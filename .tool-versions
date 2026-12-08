@@ -11,4 +11,4 @@
 ruby 3.4.12
 
 # Should roughly match the runtime installed in buildspec-acceptance.yml
-nodejs 24.11.1
+nodejs 26.14.0
