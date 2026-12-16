@@ -3,11 +3,11 @@ GEM
   specs:
     ast (2.4.3)
     aws-eventstream (1.4.1)
-    aws-partitions (1.1319.0)
-    aws-sdk-cloudwatch (1.163.0)
-      aws-sdk-core (~> 3, >= 3.270.0)
+    aws-partitions (1.1322.0)
+    aws-sdk-cloudwatch (1.164.0)
+      aws-sdk-core (~> 3, >= 3.274.0)
       aws-sigv4 (~> 1.5)
-    aws-sdk-core (3.275.0)
+    aws-sdk-core (3.276.0)
       aws-eventstream (~> 1, >= 1.4.1)
       aws-partitions (~> 1, >= 1.992.0)
       aws-sigv4 (~> 1.9)
@@ -16,26 +16,26 @@ GEM
       jmespath (~> 1, >= 1.6.1)
       logger
       rexml (~> 3.4, >= 3.4.2)
-    aws-sdk-ec2 (1.674.0)
-      aws-sdk-core (~> 3, >= 3.270.0)
-      aws-sigv4 (~> 1.5)
-    aws-sdk-ecs (1.261.0)
-      aws-sdk-core (~> 3, >= 3.270.0)
-      aws-sigv4 (~> 1.5)
-    aws-sdk-kms (1.146.0)
+    aws-sdk-ec2 (1.677.0)
       aws-sdk-core (~> 3, >= 3.274.0)
       aws-sigv4 (~> 1.5)
-    aws-sdk-s3 (1.245.2)
-      aws-sdk-core (~> 3, >= 3.269.0)
+    aws-sdk-ecs (1.262.0)
+      aws-sdk-core (~> 3, >= 3.274.0)
+      aws-sigv4 (~> 1.5)
+    aws-sdk-kms (1.147.0)
+      aws-sdk-core (~> 3, >= 3.276.0)
+      aws-sigv4 (~> 1.5)
+    aws-sdk-s3 (1.247.0)
+      aws-sdk-core (~> 3, >= 3.274.0)
       aws-sdk-kms (~> 1)
       aws-sigv4 (~> 1.5)
-    aws-sdk-states (1.125.0)
-      aws-sdk-core (~> 3, >= 3.270.0)
+    aws-sdk-states (1.126.0)
+      aws-sdk-core (~> 3, >= 3.274.0)
       aws-sigv4 (~> 1.5)
     aws-sigv4 (1.12.1)
       aws-eventstream (~> 1, >= 1.0.2)
     base64 (0.3.0)
-    bigdecimal (4.1.3)
+    bigdecimal (4.1.4)
     date (3.6.0)
     jmespath (1.7.0)
     json (3.2.0)
@@ -81,7 +81,7 @@ GEM
     racc (1.8.1)
     rainbow (3.1.1)
     regexp_parser (2.13.4)
-    rexml (3.4.7)
+    rexml (3.4.8)
     rubocop (1.93.0)
       json (>= 2.3)
       language_server-protocol (~> 3.17.0.2)
@@ -130,17 +130,17 @@ DEPENDENCIES
 CHECKSUMS
   ast (2.4.3) sha256=954615157c1d6a382bc27d690d973195e79db7f55e9765ac7c481c60bdb4d383
   aws-eventstream (1.4.1) sha256=ceb6a99c61df4bb00344e54aed0351574beca24f87a0d1487d1d2ed80929ce96
-  aws-partitions (1.1319.0) sha256=3b0c0de99ab60c1ac9a2edee906a89dfffc1b463cd3b3be5ed9e3d9e2b7a0be0
-  aws-sdk-cloudwatch (1.163.0) sha256=3f4ed08bc955f0a4b722d1bd7d0d458b74e74d4bc3e4035d7217f63b6b73fcf3
-  aws-sdk-core (3.275.0) sha256=bed4b48407a74887253b860d4878e6e51b3af577d4d57152b19a9115c8991314
-  aws-sdk-ec2 (1.674.0) sha256=e636077d8276ccf477dd00f73306c4cd6c2fafd6c70615ccf1895797b908a3b6
-  aws-sdk-ecs (1.261.0) sha256=aba19f598daf6ccd904ff5c6f53135748fb25c97eb4663f1370a5a91e8bbdf7c
-  aws-sdk-kms (1.146.0) sha256=3c99d0fc02244c4d5ca5c916b322f0ee1faa3f1bd52de4324b9431d87c68665e
-  aws-sdk-s3 (1.245.2) sha256=df02d9a5d969728c8c6f3b48e783646a839215dca6c5242cea45eb14144fad7a
-  aws-sdk-states (1.125.0) sha256=b65c05ae588e2c1da2fa88fd93f53eda2ecef02f610f170e47c526a32d0b1be3
+  aws-partitions (1.1322.0) sha256=cd18483ed70a0f036de9c34ffeef67d82bf854d497dc224d272a8d811431e7ca
+  aws-sdk-cloudwatch (1.164.0) sha256=d130c188424c92c39581366b6b474ff6cc2c9e19fc957b0d780ca41f271c2d56
+  aws-sdk-core (3.276.0) sha256=afc105ba3a816c414b5df3d1c30ae4b38d8bb64783d425859fa51f4e06bd1108
+  aws-sdk-ec2 (1.677.0) sha256=10ea8cb1f437b7e7f62f95b404dadc429a274d4112444c317135f480760130e9
+  aws-sdk-ecs (1.262.0) sha256=3194c4d0f555ddc996c498b06f1af7411817d695ff1f7f432f0a9339ec4f70f3
+  aws-sdk-kms (1.147.0) sha256=017484dbac75d7f4dac621b6e3ca6e1cb60fe052e72a00bc17abca60a7fcfd0d
+  aws-sdk-s3 (1.247.0) sha256=51c9b7825e81304ebdd2eb0f451fec9e86d368893126884e5f847e216fb0e3c4
+  aws-sdk-states (1.126.0) sha256=084240d17572e184a11a7600670a9f15d07504f6fb21670b71a0e0f6fb14e839
   aws-sigv4 (1.12.1) sha256=6973ff95cb0fd0dc58ba26e90e9510a2219525d07620c8babeb70ef831826c00
   base64 (0.3.0) sha256=27337aeabad6ffae05c265c450490628ef3ebd4b67be58257393227588f5a97b
-  bigdecimal (4.1.3) sha256=61ebe1e5e559bdc3cc6f2c0ee7f427321fc838f59611c294356eb04d6e21cf66
+  bigdecimal (4.1.4) sha256=786b23cdc1f7d300c68400d618781cf8c812a5eceb657e7792774569a8cae593
   date (3.6.0) sha256=18ac945c4e24ebd93534f8eab8c2fd8c5604b3e977105b3798d62a1e8d27b580
   jmespath (1.7.0) sha256=bc157b11bf3fd676b1156d64370f62c65d9d5a9b5dd827360957f42321d76ca7
   json (3.2.0) sha256=4a4e222a9ee6ffb296ab3171b6b39d85fec83afc4e7b57eee17edf68c74aec87
@@ -168,7 +168,7 @@ CHECKSUMS
   racc (1.8.1) sha256=4a7f6929691dbec8b5209a0b373bc2614882b55fc5d2e447a21aaa691303d62f
   rainbow (3.1.1) sha256=039491aa3a89f42efa1d6dec2fc4e62ede96eb6acd95e52f1ad581182b79bc6a
   regexp_parser (2.13.4) sha256=1d0547814f57e6f00946957bd0ca201bc42f42cfb08eee89df60998aedcd8a3b
-  rexml (3.4.7) sha256=b54f660eccf6bde386725e01292b2e9552d522a14750021034656444b8f31618
+  rexml (3.4.8) sha256=bea035564803d2b68ec88d389c0adfc04f425ce1367b10e50b6eda70622ad5ee
   rubocop (1.93.0) sha256=cb675628d17fe21dfab42f84848040ca2785c22ee4df41c888bfc404f3e74684
   rubocop-ast (1.54.0) sha256=11f7cadec54e593e905b1bb78f2b28bdd4b8e13b34cb82fe49c876e3dd5008c1
   ruby-progressbar (1.13.0) sha256=80fc9c47a9b640d6834e0dc7b3c94c9df37f08cb072b7761e4a71e22cff29b33
