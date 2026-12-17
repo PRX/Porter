@@ -287,7 +287,7 @@ describe Hls::FFmpeg do
       _(g).must_include "[d1]atrim=start_pts=3360000,asetpts=PTS-3360000[e1]"
     end
 
-    it "joins the spans and feeds the existing split from the result" do
+    it "joins the spans and feeds the rung split from the result" do
       g = graph(spans([0, 65], [70, nil]))
       _(g).must_include "[k0][e0][k1][e1]concat=n=2:v=1:a=1[vcut][acut];[vcut]split=4[s_1080p]"
     end
@@ -310,7 +310,7 @@ describe Hls::FFmpeg do
       _(value_after(c, "-segment_times")).wont_be_nil
     end
 
-    it "still decodes the input exactly once" do
+    it "decodes the input exactly once" do
       _(cmd(keep: spans([0, 65], [70, nil])).count("-i")).must_equal 1
     end
 
