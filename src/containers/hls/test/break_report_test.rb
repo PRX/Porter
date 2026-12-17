@@ -148,7 +148,7 @@ describe Hls::BreakReport do
       end
     end
 
-    it "keeps a point beside it in today's three-key shape" do
+    it "reports a point beside it without RemovedDuration" do
       Dir.mktmpdir do |dir|
         pl = playlist_with_boundaries(dir, [6.0, 12.0, 18.0])
         r = Hls::BreakReport.build([placed(6.0, "6.000000", nil), placed([12.0, 17.0], "12.000000", Rational(5))],

@@ -30,7 +30,7 @@ describe Hls::Edits do
       _(entries[4].requested).must_equal [100.0, nil]
     end
 
-    it "keeps today's errors for points" do
+    it "refuses negative or non-numeric points" do
       _(_ { Hls::Edits.parse([-1.0]) }.must_raise(StandardError).message)
         .must_equal "AdBreaks must be positive numbers of seconds"
       _ { Hls::Edits.parse(["banana"]) }.must_raise ArgumentError
@@ -47,7 +47,7 @@ describe Hls::Edits do
   end
 
   describe "without ranges" do
-    it "passes points and duration through untouched, so Boundaries sees today's input" do
+    it "passes points and duration through to Boundaries untouched" do
       p = plan([30.0, 90.5])
       _(p.cut?).must_equal false
       _(p.keep).must_be_nil
