@@ -2,11 +2,11 @@ GEM
   remote: https://rubygems.org/
   specs:
     aws-eventstream (1.4.1)
-    aws-partitions (1.1327.0)
-    aws-sdk-cloudwatch (1.164.0)
-      aws-sdk-core (~> 3, >= 3.274.0)
+    aws-partitions (1.1330.0)
+    aws-sdk-cloudwatch (1.166.0)
+      aws-sdk-core (~> 3, >= 3.277.0)
       aws-sigv4 (~> 1.5)
-    aws-sdk-core (3.278.1)
+    aws-sdk-core (3.279.0)
       aws-eventstream (~> 1, >= 1.4.1)
       aws-partitions (~> 1, >= 1.992.0)
       aws-sigv4 (~> 1.9)
@@ -15,15 +15,15 @@ GEM
       jmespath (~> 1, >= 1.6.1)
       logger
       rexml (~> 3.4, >= 3.4.2)
-    aws-sdk-kms (1.149.0)
-      aws-sdk-core (~> 3, >= 3.278.0)
+    aws-sdk-kms (1.150.0)
+      aws-sdk-core (~> 3, >= 3.279.0)
       aws-sigv4 (~> 1.5)
-    aws-sdk-s3 (1.247.0)
-      aws-sdk-core (~> 3, >= 3.274.0)
+    aws-sdk-s3 (1.249.0)
+      aws-sdk-core (~> 3, >= 3.277.0)
       aws-sdk-kms (~> 1)
       aws-sigv4 (~> 1.5)
-    aws-sdk-states (1.126.0)
-      aws-sdk-core (~> 3, >= 3.274.0)
+    aws-sdk-states (1.128.0)
+      aws-sdk-core (~> 3, >= 3.277.0)
       aws-sigv4 (~> 1.5)
     aws-sdk-sts (1.12.0)
       aws-sdk-core (~> 3, >= 3.110.0)
@@ -43,7 +43,7 @@ GEM
     nokogiri (1.19.7-x86_64-linux-gnu)
       racc (~> 1.4)
     racc (1.8.1)
-    rexml (3.5.2)
+    rexml (3.5.3)
 
 PLATFORMS
   arm64-darwin-22
